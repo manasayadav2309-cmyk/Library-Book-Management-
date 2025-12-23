@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main() {
+    int books;
+    scanf("%d", &books);
+
+    if(books > 0)
+        printf("Books available");
+    else
+        printf("No books available");
+
+    return 0;
+}
